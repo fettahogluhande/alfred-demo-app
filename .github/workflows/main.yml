@@ -1,0 +1,12 @@
+name: main
+on:
+  workflow_dispatch:
+    inputs:
+      versioning: {}
+      user: {}
+      project: {}
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "${{ github.repository }} project=${{ inputs.project }}"
